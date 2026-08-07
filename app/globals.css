@@ -1,26 +1,274 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  scrollbar-gutter: auto;
 }
+
+/* Make Plasmic content full-width */
+.plasmic_page_wrapper {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+div[data-plasmic-name="root"] {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+}
+
+div[data-plasmic-name="desktop1"] {
+  width: 1440px !important;
+  zoom: min(1, calc(100vw / 1440px)) !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  position: relative;
+}
+
+.scroll-slide-up {
+  opacity: 0;
+  transform: translateY(100px);
+  transition: opacity 1.2s ease-out, transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.scroll-slide-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes marquee-loop {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee-loop 30s linear infinite;
+  display: flex;
+  width: max-content;
+}
+/* Auto-generated tech stack hover animations */
+div[data-plasmic-name="desktop1"] * {
+  transition: transform 0.3s ease !important;
+}
+
+div[data-plasmic-name="desktop1"]:has([class*="rectangle26"]:hover) [class*="rectangle26"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle26"]:hover) [class*="text___4LJdt"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle26"]:hover) [class*="text__fFibu"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle26"]:hover) [class*="nextjsProductLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="text___4LJdt"]:hover) [class*="rectangle26"],
+div[data-plasmic-name="desktop1"]:has([class*="text___4LJdt"]:hover) [class*="text___4LJdt"],
+div[data-plasmic-name="desktop1"]:has([class*="text___4LJdt"]:hover) [class*="text__fFibu"],
+div[data-plasmic-name="desktop1"]:has([class*="text___4LJdt"]:hover) [class*="nextjsProductLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__fFibu"]:hover) [class*="rectangle26"],
+div[data-plasmic-name="desktop1"]:has([class*="text__fFibu"]:hover) [class*="text___4LJdt"],
+div[data-plasmic-name="desktop1"]:has([class*="text__fFibu"]:hover) [class*="text__fFibu"],
+div[data-plasmic-name="desktop1"]:has([class*="text__fFibu"]:hover) [class*="nextjsProductLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="nextjsProductLogo1"]:hover) [class*="rectangle26"],
+div[data-plasmic-name="desktop1"]:has([class*="nextjsProductLogo1"]:hover) [class*="text___4LJdt"],
+div[data-plasmic-name="desktop1"]:has([class*="nextjsProductLogo1"]:hover) [class*="text__fFibu"],
+div[data-plasmic-name="desktop1"]:has([class*="nextjsProductLogo1"]:hover) [class*="nextjsProductLogo1"] {
+  transform: translateY(-10px) !important;
+}
+
+div[data-plasmic-name="desktop1"]:has([class*="rectangle30"]:hover) [class*="rectangle30"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle30"]:hover) [class*="text___2DfzE"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle30"]:hover) [class*="text__a2PaQ"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle30"]:hover) [class*="_4261961"],
+div[data-plasmic-name="desktop1"]:has([class*="text___2DfzE"]:hover) [class*="rectangle30"],
+div[data-plasmic-name="desktop1"]:has([class*="text___2DfzE"]:hover) [class*="text___2DfzE"],
+div[data-plasmic-name="desktop1"]:has([class*="text___2DfzE"]:hover) [class*="text__a2PaQ"],
+div[data-plasmic-name="desktop1"]:has([class*="text___2DfzE"]:hover) [class*="_4261961"],
+div[data-plasmic-name="desktop1"]:has([class*="text__a2PaQ"]:hover) [class*="rectangle30"],
+div[data-plasmic-name="desktop1"]:has([class*="text__a2PaQ"]:hover) [class*="text___2DfzE"],
+div[data-plasmic-name="desktop1"]:has([class*="text__a2PaQ"]:hover) [class*="text__a2PaQ"],
+div[data-plasmic-name="desktop1"]:has([class*="text__a2PaQ"]:hover) [class*="_4261961"],
+div[data-plasmic-name="desktop1"]:has([class*="_4261961"]:hover) [class*="rectangle30"],
+div[data-plasmic-name="desktop1"]:has([class*="_4261961"]:hover) [class*="text___2DfzE"],
+div[data-plasmic-name="desktop1"]:has([class*="_4261961"]:hover) [class*="text__a2PaQ"],
+div[data-plasmic-name="desktop1"]:has([class*="_4261961"]:hover) [class*="_4261961"] {
+  transform: translateY(-10px) !important;
+}
+
+div[data-plasmic-name="desktop1"]:has([class*="rectangle36"]:hover) [class*="rectangle36"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle36"]:hover) [class*="text__hvEpa"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle36"]:hover) [class*="text__uEp"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle36"]:hover) [class*="figmaLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__hvEpa"]:hover) [class*="rectangle36"],
+div[data-plasmic-name="desktop1"]:has([class*="text__hvEpa"]:hover) [class*="text__hvEpa"],
+div[data-plasmic-name="desktop1"]:has([class*="text__hvEpa"]:hover) [class*="text__uEp"],
+div[data-plasmic-name="desktop1"]:has([class*="text__hvEpa"]:hover) [class*="figmaLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__uEp"]:hover) [class*="rectangle36"],
+div[data-plasmic-name="desktop1"]:has([class*="text__uEp"]:hover) [class*="text__hvEpa"],
+div[data-plasmic-name="desktop1"]:has([class*="text__uEp"]:hover) [class*="text__uEp"],
+div[data-plasmic-name="desktop1"]:has([class*="text__uEp"]:hover) [class*="figmaLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="figmaLogo1"]:hover) [class*="rectangle36"],
+div[data-plasmic-name="desktop1"]:has([class*="figmaLogo1"]:hover) [class*="text__hvEpa"],
+div[data-plasmic-name="desktop1"]:has([class*="figmaLogo1"]:hover) [class*="text__uEp"],
+div[data-plasmic-name="desktop1"]:has([class*="figmaLogo1"]:hover) [class*="figmaLogo1"] {
+  transform: translateY(-10px) !important;
+}
+
+div[data-plasmic-name="desktop1"]:has([class*="rectangle38"]:hover) [class*="rectangle38"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle38"]:hover) [class*="text__i8O"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle38"]:hover) [class*="text__rq96F"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle38"]:hover) [class*="mikrotikLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__i8O"]:hover) [class*="rectangle38"],
+div[data-plasmic-name="desktop1"]:has([class*="text__i8O"]:hover) [class*="text__i8O"],
+div[data-plasmic-name="desktop1"]:has([class*="text__i8O"]:hover) [class*="text__rq96F"],
+div[data-plasmic-name="desktop1"]:has([class*="text__i8O"]:hover) [class*="mikrotikLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__rq96F"]:hover) [class*="rectangle38"],
+div[data-plasmic-name="desktop1"]:has([class*="text__rq96F"]:hover) [class*="text__i8O"],
+div[data-plasmic-name="desktop1"]:has([class*="text__rq96F"]:hover) [class*="text__rq96F"],
+div[data-plasmic-name="desktop1"]:has([class*="text__rq96F"]:hover) [class*="mikrotikLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="mikrotikLogo1"]:hover) [class*="rectangle38"],
+div[data-plasmic-name="desktop1"]:has([class*="mikrotikLogo1"]:hover) [class*="text__i8O"],
+div[data-plasmic-name="desktop1"]:has([class*="mikrotikLogo1"]:hover) [class*="text__rq96F"],
+div[data-plasmic-name="desktop1"]:has([class*="mikrotikLogo1"]:hover) [class*="mikrotikLogo1"] {
+  transform: translateY(-10px) !important;
+}
+
+div[data-plasmic-name="desktop1"]:has([class*="rectangle39"]:hover) [class*="rectangle39"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle39"]:hover) [class*="text__iPg2I"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle39"]:hover) [class*="text__tyH87"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle39"]:hover) [class*="images81"],
+div[data-plasmic-name="desktop1"]:has([class*="text__iPg2I"]:hover) [class*="rectangle39"],
+div[data-plasmic-name="desktop1"]:has([class*="text__iPg2I"]:hover) [class*="text__iPg2I"],
+div[data-plasmic-name="desktop1"]:has([class*="text__iPg2I"]:hover) [class*="text__tyH87"],
+div[data-plasmic-name="desktop1"]:has([class*="text__iPg2I"]:hover) [class*="images81"],
+div[data-plasmic-name="desktop1"]:has([class*="text__tyH87"]:hover) [class*="rectangle39"],
+div[data-plasmic-name="desktop1"]:has([class*="text__tyH87"]:hover) [class*="text__iPg2I"],
+div[data-plasmic-name="desktop1"]:has([class*="text__tyH87"]:hover) [class*="text__tyH87"],
+div[data-plasmic-name="desktop1"]:has([class*="text__tyH87"]:hover) [class*="images81"],
+div[data-plasmic-name="desktop1"]:has([class*="images81"]:hover) [class*="rectangle39"],
+div[data-plasmic-name="desktop1"]:has([class*="images81"]:hover) [class*="text__iPg2I"],
+div[data-plasmic-name="desktop1"]:has([class*="images81"]:hover) [class*="text__tyH87"],
+div[data-plasmic-name="desktop1"]:has([class*="images81"]:hover) [class*="images81"] {
+  transform: translateY(-10px) !important;
+}
+
+div[data-plasmic-name="desktop1"]:has([class*="rectangle40"]:hover) [class*="rectangle40"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle40"]:hover) [class*="text__vCJey"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle40"]:hover) [class*="text__oRf8I"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle40"]:hover) [class*="esp32S3Fh4R2Spl1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__vCJey"]:hover) [class*="rectangle40"],
+div[data-plasmic-name="desktop1"]:has([class*="text__vCJey"]:hover) [class*="text__vCJey"],
+div[data-plasmic-name="desktop1"]:has([class*="text__vCJey"]:hover) [class*="text__oRf8I"],
+div[data-plasmic-name="desktop1"]:has([class*="text__vCJey"]:hover) [class*="esp32S3Fh4R2Spl1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__oRf8I"]:hover) [class*="rectangle40"],
+div[data-plasmic-name="desktop1"]:has([class*="text__oRf8I"]:hover) [class*="text__vCJey"],
+div[data-plasmic-name="desktop1"]:has([class*="text__oRf8I"]:hover) [class*="text__oRf8I"],
+div[data-plasmic-name="desktop1"]:has([class*="text__oRf8I"]:hover) [class*="esp32S3Fh4R2Spl1"],
+div[data-plasmic-name="desktop1"]:has([class*="esp32S3Fh4R2Spl1"]:hover) [class*="rectangle40"],
+div[data-plasmic-name="desktop1"]:has([class*="esp32S3Fh4R2Spl1"]:hover) [class*="text__vCJey"],
+div[data-plasmic-name="desktop1"]:has([class*="esp32S3Fh4R2Spl1"]:hover) [class*="text__oRf8I"],
+div[data-plasmic-name="desktop1"]:has([class*="esp32S3Fh4R2Spl1"]:hover) [class*="esp32S3Fh4R2Spl1"] {
+  transform: translateY(-10px) !important;
+}
+
+div[data-plasmic-name="desktop1"]:has([class*="rectangle32"]:hover) [class*="rectangle32"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle32"]:hover) [class*="text__u05Eh"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle32"]:hover) [class*="text__rGecW"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle32"]:hover) [class*="kritaLogoPngSeeklogo5102581"],
+div[data-plasmic-name="desktop1"]:has([class*="text__u05Eh"]:hover) [class*="rectangle32"],
+div[data-plasmic-name="desktop1"]:has([class*="text__u05Eh"]:hover) [class*="text__u05Eh"],
+div[data-plasmic-name="desktop1"]:has([class*="text__u05Eh"]:hover) [class*="text__rGecW"],
+div[data-plasmic-name="desktop1"]:has([class*="text__u05Eh"]:hover) [class*="kritaLogoPngSeeklogo5102581"],
+div[data-plasmic-name="desktop1"]:has([class*="text__rGecW"]:hover) [class*="rectangle32"],
+div[data-plasmic-name="desktop1"]:has([class*="text__rGecW"]:hover) [class*="text__u05Eh"],
+div[data-plasmic-name="desktop1"]:has([class*="text__rGecW"]:hover) [class*="text__rGecW"],
+div[data-plasmic-name="desktop1"]:has([class*="text__rGecW"]:hover) [class*="kritaLogoPngSeeklogo5102581"],
+div[data-plasmic-name="desktop1"]:has([class*="kritaLogoPngSeeklogo5102581"]:hover) [class*="rectangle32"],
+div[data-plasmic-name="desktop1"]:has([class*="kritaLogoPngSeeklogo5102581"]:hover) [class*="text__u05Eh"],
+div[data-plasmic-name="desktop1"]:has([class*="kritaLogoPngSeeklogo5102581"]:hover) [class*="text__rGecW"],
+div[data-plasmic-name="desktop1"]:has([class*="kritaLogoPngSeeklogo5102581"]:hover) [class*="kritaLogoPngSeeklogo5102581"] {
+  transform: translateY(-10px) !important;
+}
+
+div[data-plasmic-name="desktop1"]:has([class*="rectangle35"]:hover) [class*="rectangle35"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle35"]:hover) [class*="text__u0H65"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle35"]:hover) [class*="text___2PrV"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle35"]:hover) [class*="channels4Profile1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__u0H65"]:hover) [class*="rectangle35"],
+div[data-plasmic-name="desktop1"]:has([class*="text__u0H65"]:hover) [class*="text__u0H65"],
+div[data-plasmic-name="desktop1"]:has([class*="text__u0H65"]:hover) [class*="text___2PrV"],
+div[data-plasmic-name="desktop1"]:has([class*="text__u0H65"]:hover) [class*="channels4Profile1"],
+div[data-plasmic-name="desktop1"]:has([class*="text___2PrV"]:hover) [class*="rectangle35"],
+div[data-plasmic-name="desktop1"]:has([class*="text___2PrV"]:hover) [class*="text__u0H65"],
+div[data-plasmic-name="desktop1"]:has([class*="text___2PrV"]:hover) [class*="text___2PrV"],
+div[data-plasmic-name="desktop1"]:has([class*="text___2PrV"]:hover) [class*="channels4Profile1"],
+div[data-plasmic-name="desktop1"]:has([class*="channels4Profile1"]:hover) [class*="rectangle35"],
+div[data-plasmic-name="desktop1"]:has([class*="channels4Profile1"]:hover) [class*="text__u0H65"],
+div[data-plasmic-name="desktop1"]:has([class*="channels4Profile1"]:hover) [class*="text___2PrV"],
+div[data-plasmic-name="desktop1"]:has([class*="channels4Profile1"]:hover) [class*="channels4Profile1"] {
+  transform: translateY(-10px) !important;
+}
+
+div[data-plasmic-name="desktop1"]:has([class*="rectangle31"]:hover) [class*="rectangle31"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle31"]:hover) [class*="text__vWVro"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle31"]:hover) [class*="text__uY3L"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle31"]:hover) [class*="asepriteLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__vWVro"]:hover) [class*="rectangle31"],
+div[data-plasmic-name="desktop1"]:has([class*="text__vWVro"]:hover) [class*="text__vWVro"],
+div[data-plasmic-name="desktop1"]:has([class*="text__vWVro"]:hover) [class*="text__uY3L"],
+div[data-plasmic-name="desktop1"]:has([class*="text__vWVro"]:hover) [class*="asepriteLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__uY3L"]:hover) [class*="rectangle31"],
+div[data-plasmic-name="desktop1"]:has([class*="text__uY3L"]:hover) [class*="text__vWVro"],
+div[data-plasmic-name="desktop1"]:has([class*="text__uY3L"]:hover) [class*="text__uY3L"],
+div[data-plasmic-name="desktop1"]:has([class*="text__uY3L"]:hover) [class*="asepriteLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="asepriteLogo1"]:hover) [class*="rectangle31"],
+div[data-plasmic-name="desktop1"]:has([class*="asepriteLogo1"]:hover) [class*="text__vWVro"],
+div[data-plasmic-name="desktop1"]:has([class*="asepriteLogo1"]:hover) [class*="text__uY3L"],
+div[data-plasmic-name="desktop1"]:has([class*="asepriteLogo1"]:hover) [class*="asepriteLogo1"] {
+  transform: translateY(-10px) !important;
+}
+
+div[data-plasmic-name="desktop1"]:has([class*="rectangle27"]:hover) [class*="rectangle27"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle27"]:hover) [class*="text__mm4KJ"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle27"]:hover) [class*="text__hNyG"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle27"]:hover) [class*="laravelLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__mm4KJ"]:hover) [class*="rectangle27"],
+div[data-plasmic-name="desktop1"]:has([class*="text__mm4KJ"]:hover) [class*="text__mm4KJ"],
+div[data-plasmic-name="desktop1"]:has([class*="text__mm4KJ"]:hover) [class*="text__hNyG"],
+div[data-plasmic-name="desktop1"]:has([class*="text__mm4KJ"]:hover) [class*="laravelLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__hNyG"]:hover) [class*="rectangle27"],
+div[data-plasmic-name="desktop1"]:has([class*="text__hNyG"]:hover) [class*="text__mm4KJ"],
+div[data-plasmic-name="desktop1"]:has([class*="text__hNyG"]:hover) [class*="text__hNyG"],
+div[data-plasmic-name="desktop1"]:has([class*="text__hNyG"]:hover) [class*="laravelLogo1"],
+div[data-plasmic-name="desktop1"]:has([class*="laravelLogo1"]:hover) [class*="rectangle27"],
+div[data-plasmic-name="desktop1"]:has([class*="laravelLogo1"]:hover) [class*="text__mm4KJ"],
+div[data-plasmic-name="desktop1"]:has([class*="laravelLogo1"]:hover) [class*="text__hNyG"],
+div[data-plasmic-name="desktop1"]:has([class*="laravelLogo1"]:hover) [class*="laravelLogo1"] {
+  transform: translateY(-10px) !important;
+}
+
+div[data-plasmic-name="desktop1"]:has([class*="rectangle37"]:hover) [class*="rectangle37"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle37"]:hover) [class*="text__jHk0"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle37"]:hover) [class*="text__vNry"],
+div[data-plasmic-name="desktop1"]:has([class*="rectangle37"]:hover) [class*="unnamed1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__jHk0"]:hover) [class*="rectangle37"],
+div[data-plasmic-name="desktop1"]:has([class*="text__jHk0"]:hover) [class*="text__jHk0"],
+div[data-plasmic-name="desktop1"]:has([class*="text__jHk0"]:hover) [class*="text__vNry"],
+div[data-plasmic-name="desktop1"]:has([class*="text__jHk0"]:hover) [class*="unnamed1"],
+div[data-plasmic-name="desktop1"]:has([class*="text__vNry"]:hover) [class*="rectangle37"],
+div[data-plasmic-name="desktop1"]:has([class*="text__vNry"]:hover) [class*="text__jHk0"],
+div[data-plasmic-name="desktop1"]:has([class*="text__vNry"]:hover) [class*="text__vNry"],
+div[data-plasmic-name="desktop1"]:has([class*="text__vNry"]:hover) [class*="unnamed1"],
+div[data-plasmic-name="desktop1"]:has([class*="unnamed1"]:hover) [class*="rectangle37"],
+div[data-plasmic-name="desktop1"]:has([class*="unnamed1"]:hover) [class*="text__jHk0"],
+div[data-plasmic-name="desktop1"]:has([class*="unnamed1"]:hover) [class*="text__vNry"],
+div[data-plasmic-name="desktop1"]:has([class*="unnamed1"]:hover) [class*="unnamed1"] {
+  transform: translateY(-10px) !important;
+}
+

@@ -1,0 +1,189 @@
+{
+  "projects": [
+    {
+      "projectId": "6MGmwjkHKNS1oZ4E7nwJcJ",
+      "version": "latest",
+      "dependencies": {},
+      "lang": "ts",
+      "fileLocks": [
+        {
+          "assetId": "6MGmwjkHKNS1oZ4E7nwJcJ",
+          "type": "projectCss",
+          "checksum": "1295a900c8e13abc8b1623fb039feafd"
+        },
+        {
+          "assetId": "6MGmwjkHKNS1oZ4E7nwJcJ",
+          "checksum": "3f1eb54750fdfb331bc7b957b7d06e4b",
+          "type": "projectModule"
+        },
+        {
+          "assetId": "6MGmwjkHKNS1oZ4E7nwJcJ",
+          "checksum": "89bd605221c0dadd4c7706e51c3fed9e",
+          "type": "styleTokensProvider"
+        },
+        {
+          "type": "renderModule",
+          "assetId": "ZEJKm2oTNuzg",
+          "checksum": "621442b41b743233889e47850463253f"
+        },
+        {
+          "type": "cssRules",
+          "assetId": "ZEJKm2oTNuzg",
+          "checksum": "621442b41b743233889e47850463253f"
+        },
+        {
+          "type": "icon",
+          "assetId": "izGemR9FNKI3",
+          "checksum": "45fb74fbb0ad3a44f6120d86542dae9b"
+        },
+        {
+          "type": "image",
+          "assetId": "jROXGT1KHeFl",
+          "checksum": "d1b08bce8ee9cb5f7c7237868195c61d"
+        },
+        {
+          "type": "image",
+          "assetId": "nJf1i9L1yQz4",
+          "checksum": "efb8e231a8bbbe6b062f7582787cac10"
+        },
+        {
+          "type": "image",
+          "assetId": "r6MWHUHPPYRs",
+          "checksum": "8a0ed089fafc6dbbfea49f385347709d"
+        },
+        {
+          "type": "image",
+          "assetId": "khqV6gTWTBQ4",
+          "checksum": "d34151df6527b593ade347efc3080cb4"
+        },
+        {
+          "type": "image",
+          "assetId": "LI8qh7zBde_8",
+          "checksum": "82b14f6904a662d900f93e9c88504ded"
+        },
+        {
+          "type": "image",
+          "assetId": "7AIEyjRtYglO",
+          "checksum": "caef0ca7fcde5105df73f96d1f4e2c22"
+        },
+        {
+          "type": "image",
+          "assetId": "t-0vqitN_GEE",
+          "checksum": "54a674a0080727c4b812ec17f2af4e26"
+        },
+        {
+          "type": "image",
+          "assetId": "IKCbHoDZT6wX",
+          "checksum": "d696a61636a2362ec5836101ffff84fe"
+        },
+        {
+          "type": "image",
+          "assetId": "zTJeOcvvgNn7",
+          "checksum": "ba5f395accaf09fdc3797a4835c933ed"
+        },
+        {
+          "type": "image",
+          "assetId": "qk0YMsy7x1b1",
+          "checksum": "27c98dec796ddbe7e0e5e0c4be3f2e02"
+        },
+        {
+          "type": "image",
+          "assetId": "QfxYTQXWawZv",
+          "checksum": "3480948cfc0ad557dc8eca6592947bb0"
+        },
+        {
+          "type": "image",
+          "assetId": "ZT8fKma9zKeI",
+          "checksum": "a0bb4ef88c1d5b9a2dcd1e711a197e1e"
+        },
+        {
+          "type": "image",
+          "assetId": "jj9JLLbigLo2",
+          "checksum": "8690516ac0a85cd921d0130ae6c3eff5"
+        },
+        {
+          "type": "image",
+          "assetId": "3XuBFaybGogb",
+          "checksum": "3c869d66e0a8b236b411bd1ed26cf52b"
+        },
+        {
+          "type": "image",
+          "assetId": "plArGJQ0dbx6",
+          "checksum": "2ae18d0568af31bd8f432dcf7a9b6d84"
+        },
+        {
+          "type": "image",
+          "assetId": "uO7FZaiQJjf8",
+          "checksum": "f9ae95652cf2a0d5f5a47fb3a00eb928"
+        },
+        {
+          "type": "image",
+          "assetId": "_KuOkaQ89U7K",
+          "checksum": "d1ac45dad3593df132c6ae885469584c"
+        },
+        {
+          "type": "image",
+          "assetId": "yEW2UWafnjYm",
+          "checksum": "51b71d70c7898914ff7fb9c118016703"
+        },
+        {
+          "type": "image",
+          "assetId": "gtSM3HMo4yYs",
+          "checksum": "d1f392bb9d884585d90864716eea0616"
+        },
+        {
+          "type": "image",
+          "assetId": "VGR4V7Q8isSL",
+          "checksum": "dbe0e967728024cf930b49aa1f64cc62"
+        },
+        {
+          "type": "image",
+          "assetId": "AOQs7FC9eZvv",
+          "checksum": "f4ddc1355691d10eec733beb95b4c731"
+        },
+        {
+          "type": "image",
+          "assetId": "FCdWZ1hKhUdU",
+          "checksum": "bb4543ea6fb7879cc08a47c6c390df17"
+        },
+        {
+          "type": "image",
+          "assetId": "w4PIFyeqR5SL",
+          "checksum": "79c2515640c75d330945c11149fbb221"
+        },
+        {
+          "type": "image",
+          "assetId": "ZrU_zTgA2gZj",
+          "checksum": "165917ea20b658f908e275d2e67dcb4e"
+        },
+        {
+          "type": "image",
+          "assetId": "QGZ-aGTCgYa_",
+          "checksum": "2158c3036d77997cd54f660c6d329b7e"
+        },
+        {
+          "type": "image",
+          "assetId": "MR12wjNJT5sS",
+          "checksum": "76e6d8ec7e3a1c16d9b9cc583960322d"
+        },
+        {
+          "type": "image",
+          "assetId": "XJ9o4mwNWmWf",
+          "checksum": "fd1eeeb657a5cd2469df3ee82bcca73e"
+        },
+        {
+          "type": "image",
+          "assetId": "1uUUWCxZamsh",
+          "checksum": "25b3e8f7ddd83e90b80b6481a2281e33"
+        },
+        {
+          "type": "image",
+          "assetId": "8XBV7E6BnDQZ",
+          "checksum": "66663d54ed30c1208e969cf42a1d8099"
+        }
+      ],
+      "codegenVersion": "0.0.3"
+    }
+  ],
+  "cliVersion": "0.1.369"
+}

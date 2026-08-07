@@ -1,0 +1,233 @@
+{
+  "platform": "nextjs",
+  "code": {
+    "lang": "ts",
+    "scheme": "blackbox",
+    "reactRuntime": "classic"
+  },
+  "style": {
+    "scheme": "css-modules",
+    "defaultStyleCssFilePath": "plasmic/plasmic__default_style.css"
+  },
+  "images": {
+    "scheme": "public-files",
+    "publicDir": "../public",
+    "publicUrlPrefix": "/"
+  },
+  "srcDir": "components",
+  "defaultPlasmicDir": "./plasmic",
+  "projects": [
+    {
+      "projectId": "6MGmwjkHKNS1oZ4E7nwJcJ",
+      "projectApiToken": "J3evU3f21Z5MVchHFU83bBNe1dHEnKhZCNYtxZalruWe2l6CYYp6Uo2robSZZwKxVDGXkPNMNix24mSwlMVQ",
+      "projectName": "Porto",
+      "version": "latest",
+      "cssFilePath": "plasmic/porto/plasmic.css",
+      "components": [
+        {
+          "id": "ZEJKm2oTNuzg",
+          "name": "Homepage",
+          "type": "managed",
+          "projectId": "6MGmwjkHKNS1oZ4E7nwJcJ",
+          "renderModuleFilePath": "plasmic/porto/PlasmicHomepage.tsx",
+          "importSpec": {
+            "modulePath": "../app/page.tsx"
+          },
+          "cssFilePath": "plasmic/porto/PlasmicHomepage.module.css",
+          "scheme": "blackbox",
+          "componentType": "page",
+          "path": "/",
+          "rsc": {
+            "serverModulePath": "plasmic/porto/PlasmicHomepageServer.tsx",
+            "clientModulePath": "../app/page-client.tsx"
+          }
+        }
+      ],
+      "icons": [
+        {
+          "id": "izGemR9FNKI3",
+          "name": "Rectangle24Icon",
+          "moduleFilePath": "plasmic/porto/icons/PlasmicIcon__Rectangle24.tsx"
+        }
+      ],
+      "images": [
+        {
+          "id": "jROXGT1KHeFl",
+          "name": "grgrsssg 1",
+          "filePath": "../public/plasmic/porto/images/grgrsssg1.png"
+        },
+        {
+          "id": "nJf1i9L1yQz4",
+          "name": "2.0 1",
+          "filePath": "../public/plasmic/porto/images/_201.png"
+        },
+        {
+          "id": "r6MWHUHPPYRs",
+          "name": "grgrg3333 2",
+          "filePath": "../public/plasmic/porto/images/grgrg33332.png"
+        },
+        {
+          "id": "khqV6gTWTBQ4",
+          "name": "Mask group 1",
+          "filePath": "../public/plasmic/porto/images/maskGroup1.png"
+        },
+        {
+          "id": "LI8qh7zBde_8",
+          "name": "new artstyle unlocked 1",
+          "filePath": "../public/plasmic/porto/images/newArtstyleUnlocked1.png"
+        },
+        {
+          "id": "7AIEyjRtYglO",
+          "name": "Mascoot 1",
+          "filePath": "../public/plasmic/porto/images/mascoot1.png"
+        },
+        {
+          "id": "t-0vqitN_GEE",
+          "name": "grgrsdasdg 1",
+          "filePath": "../public/plasmic/porto/images/grgrsdasdg1.png"
+        },
+        {
+          "id": "IKCbHoDZT6wX",
+          "name": "Rectangle 41",
+          "filePath": "../public/plasmic/porto/images/rectangle41.jpg"
+        },
+        {
+          "id": "zTJeOcvvgNn7",
+          "name": "Rectangle 42",
+          "filePath": "../public/plasmic/porto/images/rectangle42.jpg"
+        },
+        {
+          "id": "qk0YMsy7x1b1",
+          "name": "Rectangle 43",
+          "filePath": "../public/plasmic/porto/images/rectangle43.jpg"
+        },
+        {
+          "id": "QfxYTQXWawZv",
+          "name": "WhatsApp Image 2026-04-15 at 11.07.12 AM 1",
+          "filePath": "../public/plasmic/porto/images/whatsAppImage20260415At110712Am1.jpg"
+        },
+        {
+          "id": "ZT8fKma9zKeI",
+          "name": "Sprite-000ds2 1",
+          "filePath": "../public/plasmic/porto/images/sprite000Ds21.png"
+        },
+        {
+          "id": "jj9JLLbigLo2",
+          "name": "grgasdasdasdrg 1",
+          "filePath": "../public/plasmic/porto/images/grgasdasdasdrg1.png"
+        },
+        {
+          "id": "3XuBFaybGogb",
+          "name": "grgrgasdasdasdasd 1",
+          "filePath": "../public/plasmic/porto/images/grgrgasdasdasdasd1.png"
+        },
+        {
+          "id": "plArGJQ0dbx6",
+          "name": "nextjs-product-logo 1",
+          "filePath": "../public/plasmic/porto/images/nextjsProductLogo1.jpg"
+        },
+        {
+          "id": "uO7FZaiQJjf8",
+          "name": "laravel_logo 1",
+          "filePath": "../public/plasmic/porto/images/laravelLogo1.jpg"
+        },
+        {
+          "id": "_KuOkaQ89U7K",
+          "name": "unnamed 1",
+          "filePath": "../public/plasmic/porto/images/unnamed1.jpg"
+        },
+        {
+          "id": "yEW2UWafnjYm",
+          "name": "426196 1",
+          "filePath": "../public/plasmic/porto/images/_4261961.png"
+        },
+        {
+          "id": "gtSM3HMo4yYs",
+          "name": "aseprite-logo 1",
+          "filePath": "../public/plasmic/porto/images/asepriteLogo1.png"
+        },
+        {
+          "id": "VGR4V7Q8isSL",
+          "name": "krita-logo-png_seeklogo-510258 1",
+          "filePath": "../public/plasmic/porto/images/kritaLogoPngSeeklogo5102581.png"
+        },
+        {
+          "id": "AOQs7FC9eZvv",
+          "name": "figma_logo 1",
+          "filePath": "../public/plasmic/porto/images/figmaLogo1.jpg"
+        },
+        {
+          "id": "FCdWZ1hKhUdU",
+          "name": "channels4_profile 1",
+          "filePath": "../public/plasmic/porto/images/channels4Profile1.jpg"
+        },
+        {
+          "id": "w4PIFyeqR5SL",
+          "name": "mikrotik_logo 1",
+          "filePath": "../public/plasmic/porto/images/mikrotikLogo1.jpg"
+        },
+        {
+          "id": "ZrU_zTgA2gZj",
+          "name": "images (8) 1",
+          "filePath": "../public/plasmic/porto/images/images81.jpg"
+        },
+        {
+          "id": "QGZ-aGTCgYa_",
+          "name": "ESP32-S3FH4R2_SPL 1",
+          "filePath": "../public/plasmic/porto/images/esp32S3Fh4R2Spl1.png"
+        },
+        {
+          "id": "MR12wjNJT5sS",
+          "name": "Adobe Express - file 1",
+          "filePath": "../public/plasmic/porto/images/adobeExpressFile1.png"
+        },
+        {
+          "id": "XJ9o4mwNWmWf",
+          "name": "Set_Of_Black_Circle_Social_Media_Logos_Wdsfdfsfdsith_New_X_logo-removebg-preview 1",
+          "filePath": "../public/plasmic/porto/images/setOfBlackCircleSocialMediaLogosWdsfdfsfdsithNewXLogoRemovebgPreview1.png"
+        },
+        {
+          "id": "1uUUWCxZamsh",
+          "name": "sdasdas-removebg-preview 1",
+          "filePath": "../public/plasmic/porto/images/sdasdasRemovebgPreview1.png"
+        },
+        {
+          "id": "8XBV7E6BnDQZ",
+          "name": "Set_Of_Black_Circle_Social_Media_Logos_With_ooooooNew_X_logo-removebg-preview 1",
+          "filePath": "../public/plasmic/porto/images/setOfBlackCircleSocialMediaLogosWithOoooooNewXLogoRemovebgPreview1.png"
+        }
+      ],
+      "indirect": false,
+      "globalContextsFilePath": "",
+      "splitsProviderFilePath": "",
+      "styleTokensProviderFilePath": "plasmic/porto/PlasmicStyleTokensProvider.tsx",
+      "dataTokensFilePath": "",
+      "projectModuleFilePath": "plasmic/porto/plasmic.tsx",
+      "codeComponents": [
+        {
+          "id": "BDGIlVqSIdHB",
+          "name": "PlasmicHead",
+          "displayName": "hostless-plasmic-head",
+          "componentImportPath": "@plasmicapp/react-web"
+        },
+        {
+          "id": "NkMwbst5nfoC",
+          "name": "Fetcher",
+          "displayName": "plasmic-data-source-fetcher",
+          "componentImportPath": "@plasmicapp/react-web/lib/data-sources"
+        }
+      ],
+      "customFunctions": []
+    }
+  ],
+  "globalVariants": {
+    "variantGroups": []
+  },
+  "wrapPagesWithGlobalContexts": true,
+  "preserveJsImportExtensions": false,
+  "nextjsConfig": {
+    "pagesDir": "../app"
+  },
+  "cliVersion": "0.1.369",
+  "$schema": "https://unpkg.com/@plasmicapp/cli@0.1.369/dist/plasmic.schema.json"
+}
