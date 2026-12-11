@@ -27,6 +27,20 @@ const gameData = [
     title: "VR Drm",          // Edit judul di baris ini
     description: "personal work",   // Edit deskripsi di baris ini
     date: "2026.08.07",             // Edit tanggal di baris ini
+  },
+  {
+    src: "https://img.youtube.com/vi/DgUHGdblCDk/hqdefault.jpg",
+    youtubeId: "DgUHGdblCDk",
+    title: "Longwall Sherare VR Simulation",
+    description: "project bersama dosen untuk perusahaan tambang",
+    date: "2026.12.11",
+  },
+  {
+    src: "https://img.youtube.com/vi/gjPQcKOtGac/hqdefault.jpg",
+    youtubeId: "gjPQcKOtGac",
+    title: "Test UI Arknights (Unity)",
+    description: "personal work",
+    date: "2026.12.11",
   }
 ];
 
@@ -35,7 +49,7 @@ export default function GamePage() {
 
   return (
     <main className="flex-grow bg-[#0C479D] min-h-screen pt-[120px] px-[5%] md:px-[8%] pb-20 relative">
-      <div className="w-full mb-8">
+      <div className="w-full mb-8 relative z-30" style={{ marginBottom: "2rem" }}>
         <Link href="/" className="inline-flex items-center bg-white text-[#0C479D] px-4 py-2 font-bold hover:bg-gray-100 text-lg transition-colors shadow-md">
           <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M10 19l-7-7m0 0l7-7m-7 7h18" /></svg>
           Back
@@ -61,21 +75,29 @@ export default function GamePage() {
         {gameData.map((game, index) => (
           <div
             key={index}
-            className="relative aspect-video overflow-hidden group cursor-pointer border-2 border-white/20 shadow-lg bg-black/20"
+            className="group cursor-pointer flex flex-col"
             onClick={() => setSelectedGame(game)}
           >
-            <Image
-              src={game.src}
-              alt={game.title}
-              fill
-              className="object-cover transition-transform duration-500 group-hover:scale-105"
-            />
-            {/* Play button overlay icon */}
-            <div className="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <svg className="w-16 h-16 text-white" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M8 5v14l11-7z" />
-              </svg>
+            <div className="relative aspect-video overflow-hidden border-2 border-white/20 shadow-lg bg-black/20">
+              <Image
+                src={game.src}
+                alt={game.title}
+                fill
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              {/* Play button overlay icon */}
+              <div className="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <svg className="w-16 h-16 text-white" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </div>
             </div>
+            <h3
+              className="text-white font-bold text-lg md:text-xl tracking-tight group-hover:text-[#9BB9EB] transition-colors"
+              style={{ marginTop: "0.75rem" }}
+            >
+              {game.title}
+            </h3>
           </div>
         ))}
       </div>

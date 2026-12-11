@@ -14,6 +14,7 @@
 "use client";
 
 import * as React from "react";
+import TypingRoles from "../../TypingRoles";
 
 import Head from "next/head";
 import Link, { LinkProps } from "next/link";
@@ -236,8 +237,8 @@ function PlasmicHomepage__RenderFunc(props: {
 
     const classesToAnimate = [
       sty.text__yxxjN, sty.text__t1RZa, sty.text__wQa71, sty.text__pCWeO, sty.text__a5Hr,
-      sty.rectangle26, sty.rectangle30, sty.rectangle36, sty.rectangle38, sty.rectangle39, sty.rectangle40, sty.rectangle32, sty.rectangle35, sty.rectangle31, sty.rectangle27, sty.rectangle37,
-      sty.text___4LJdt, sty.text__fFibu, sty.text___2DfzE, sty.text__hvEpa, sty.text__i8O, sty.text__iPg2I, sty.text__vCJey, sty.text__u05Eh, sty.text__u0H65, sty.text__vWVro, sty.text__mm4KJ, sty.text__hNyG, sty.text__jHk0, sty.text__vNry, sty.text__a2PaQ, sty.text__uY3L, sty.text__rGecW, sty.text___2PrV, sty.text__uEp, sty.text__rq96F, sty.text__tyH87, sty.text__oRf8I,
+      sty.rectangle26, sty.rectangle30, sty.rectangle36, sty.rectangleBlender, sty.rectangle38, sty.rectangle39, sty.rectangle40, sty.rectangle32, sty.rectangle35, sty.rectangle31, sty.rectangle27, sty.rectangle37,
+      sty.text___4LJdt, sty.text__fFibu, sty.text___2DfzE, sty.text__hvEpa, sty.textBlenderTitle, sty.text__i8O, sty.text__iPg2I, sty.text__vCJey, sty.text__u05Eh, sty.text__u0H65, sty.text__vWVro, sty.text__mm4KJ, sty.text__hNyG, sty.text__jHk0, sty.text__vNry, sty.text__a2PaQ, sty.text__uY3L, sty.text__rGecW, sty.text___2PrV, sty.text__uEp, sty.textBlenderDesc, sty.text__rq96F, sty.text__tyH87, sty.text__oRf8I,
       sty.rectangle42, sty.rectangle43, sty.rectangle44, sty.rectangle45, sty.rectangle46,
       sty.text__wo6Ws, sty.text__ti5Wr, sty.text__pv1Ta,
       // About Me extras
@@ -382,13 +383,14 @@ function PlasmicHomepage__RenderFunc(props: {
                 "Hi. Saya adalah mahasiswa Informatika yang memiliki passion besar di bidang digital art, khususnya game art. Bagi saya, menulis kode dan merancang desain adalah dua hal yang saling melengkapi. Saya senang membangun aplikasi dan game interaktif yang tidak hanya solid secara sistem, tapi juga dibekali dengan visual yang stunning dan berkarakter."
               }
             </div>
-            <div className={classNames("all", "__wab_text", sty.text__ruqg8)}>
-              {"> UI/UX Designer"}
+            <div className={classNames("all", "__wab_text", sty.text__ruqg8, "whitespace-nowrap !w-auto")}>
+              <TypingRoles />
             </div>
             <div
               data-plasmic-name={"rectangle21"}
               data-plasmic-override={overrides.rectangle21}
               className={classNames("all", sty.rectangle21)}
+              style={{ display: "none" }}
             />
 
             <div className={classNames("all", "__wab_text", sty.text___7LCxm)}>
@@ -494,6 +496,10 @@ function PlasmicHomepage__RenderFunc(props: {
             <div className={classNames("all", "__wab_text", sty.text__hvEpa)}>
               {"Figma"}
             </div>
+            <div className={classNames("all", sty.rectangleBlender)} />
+            <div className={classNames("all", "__wab_text", sty.textBlenderTitle)}>
+              {"Blender"}
+            </div>
             <div
               data-plasmic-name={"rectangle38"}
               data-plasmic-override={overrides.rectangle38}
@@ -548,6 +554,12 @@ function PlasmicHomepage__RenderFunc(props: {
             <div className={classNames("all", "__wab_text", sty.text__vWVro)}>
               {"Aseprite"}
             </div>
+            <Link
+              href="/certificates"
+              className={classNames("all", sty.viewCertificateBtn, "z-50")}
+            >
+              {"View Certificate"}
+            </Link>
             <div
               data-plasmic-name={"rectangle27"}
               data-plasmic-override={overrides.rectangle27}
@@ -812,6 +824,9 @@ function PlasmicHomepage__RenderFunc(props: {
               data-plasmic-override={overrides.figmaLogo1}
               className={classNames("all", sty.figmaLogo1, "transition-transform duration-300 hover:-translate-y-2")}
             />
+            <div
+              className={classNames("all", sty.blenderLogo1, "transition-transform duration-300 hover:-translate-y-2")}
+            />
 
             <div
               data-plasmic-name={"channels4Profile1"}
@@ -858,6 +873,9 @@ function PlasmicHomepage__RenderFunc(props: {
             <div className={classNames("all", "__wab_text", sty.text__uEp)}>
               {"UI/UX"}
             </div>
+            <div className={classNames("all", "__wab_text", sty.textBlenderDesc)}>
+              {"3D"}
+            </div>
             <div className={classNames("all", "__wab_text", sty.text__rq96F)}>
               {"Routing"}
             </div>
@@ -870,45 +888,87 @@ function PlasmicHomepage__RenderFunc(props: {
             <div
               data-plasmic-name={"frame5"}
               data-plasmic-override={overrides.frame5}
-              className={classNames("all", sty.frame5)}
+              className={classNames("all", sty.frame5, "relative z-50")}
             >
-              <div
-                data-plasmic-name={"adobeExpressFile1"}
-                data-plasmic-override={overrides.adobeExpressFile1}
-                className={classNames("all", sty.adobeExpressFile1)}
-              />
+              <a
+                href="https://www.youtube.com/@syx7649"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+                className="cursor-pointer transition-transform duration-200 hover:scale-110"
+              >
+                <div
+                  data-plasmic-name={"adobeExpressFile1"}
+                  data-plasmic-override={overrides.adobeExpressFile1}
+                  className={classNames("all", sty.adobeExpressFile1)}
+                />
+              </a>
 
-              <div
-                data-plasmic-name={
-                  "setOfBlackCircleSocialMediaLogosWdsfdfsfdsithNewXLogoRemovebgPreview1"
-                }
-                data-plasmic-override={
-                  overrides.setOfBlackCircleSocialMediaLogosWdsfdfsfdsithNewXLogoRemovebgPreview1
-                }
-                className={classNames(
-                  "all",
-                  sty.setOfBlackCircleSocialMediaLogosWdsfdfsfdsithNewXLogoRemovebgPreview1
-                )}
-              />
+              <a
+                href="https://www.linkedin.com/in/ramadhani-ruliano-02b49930a"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                className="cursor-pointer transition-transform duration-200 hover:scale-110"
+              >
+                <div
+                  data-plasmic-name={
+                    "setOfBlackCircleSocialMediaLogosWdsfdfsfdsithNewXLogoRemovebgPreview1"
+                  }
+                  data-plasmic-override={
+                    overrides.setOfBlackCircleSocialMediaLogosWdsfdfsfdsithNewXLogoRemovebgPreview1
+                  }
+                  className={classNames(
+                    "all",
+                    sty.setOfBlackCircleSocialMediaLogosWdsfdfsfdsithNewXLogoRemovebgPreview1
+                  )}
+                />
+              </a>
 
-              <div
-                data-plasmic-name={"sdasdasRemovebgPreview1"}
-                data-plasmic-override={overrides.sdasdasRemovebgPreview1}
-                className={classNames("all", sty.sdasdasRemovebgPreview1)}
-              />
+              <a
+                href="https://www.instagram.com/re.lians/?hl=en"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="cursor-pointer transition-transform duration-200 hover:scale-110"
+              >
+                <div
+                  data-plasmic-name={"sdasdasRemovebgPreview1"}
+                  data-plasmic-override={overrides.sdasdasRemovebgPreview1}
+                  className={classNames("all", sty.sdasdasRemovebgPreview1)}
+                />
+              </a>
 
-              <div
-                data-plasmic-name={
-                  "setOfBlackCircleSocialMediaLogosWithOoooooNewXLogoRemovebgPreview1"
-                }
-                data-plasmic-override={
-                  overrides.setOfBlackCircleSocialMediaLogosWithOoooooNewXLogoRemovebgPreview1
-                }
-                className={classNames(
-                  "all",
-                  sty.setOfBlackCircleSocialMediaLogosWithOoooooNewXLogoRemovebgPreview1
-                )}
-              />
+              <a
+                href="https://www.tiktok.com/@birdsandrhythm"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="TikTok"
+                className="cursor-pointer transition-transform duration-200 hover:scale-110"
+              >
+                <div
+                  data-plasmic-name={
+                    "setOfBlackCircleSocialMediaLogosWithOoooooNewXLogoRemovebgPreview1"
+                  }
+                  data-plasmic-override={
+                    overrides.setOfBlackCircleSocialMediaLogosWithOoooooNewXLogoRemovebgPreview1
+                  }
+                  className={classNames(
+                    "all",
+                    sty.setOfBlackCircleSocialMediaLogosWithOoooooNewXLogoRemovebgPreview1
+                  )}
+                />
+              </a>
+
+              <a
+                href="https://www.threads.com/@re.lians?xmt=AQG0EDrLOM-X4IgV5OXXWl9YPrXvuiQEc3h3GK-ye1AWrGc"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Threads"
+                className="cursor-pointer transition-transform duration-200 hover:scale-110"
+              >
+                <div className={classNames("all", sty.threadIcon)} />
+              </a>
             </div>
             <div
               data-plasmic-name={"border"}

@@ -578,6 +578,53 @@
   width: 116px;
   height: auto;
 }
+.rectangleBlender {
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  background: rgba(255, 157, 0, 1);
+  width: 189px;
+  height: 71px;
+  display: block;
+  position: absolute;
+  top: 2806px;
+  left: 323px;
+  border-radius: 10px;
+}
+.textBlenderTitle {
+  display: block;
+  font-size: 24px;
+  font-family: "Etna";
+  letter-spacing: 0em;
+  line-height: 100%;
+  color: rgba(0, 0, 0, 1);
+  position: absolute;
+  top: 2816px;
+  left: 396px;
+  width: 116px;
+  height: auto;
+}
+.blenderLogo1 {
+  background: url("/plasmic/porto/images/Blender_Image.jpg") center center / cover no-repeat;
+  width: 44px;
+  height: 44px;
+  display: block;
+  position: absolute;
+  top: 2822px;
+  left: 334px;
+}
+.textBlenderDesc {
+  display: block;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  letter-spacing: 0em;
+  line-height: 100%;
+  color: rgba(0, 0, 0, 1);
+  position: absolute;
+  top: 2846px;
+  left: 396px;
+  width: 116px;
+  height: auto;
+}
 .rectangle38 {
   box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
   background: rgba(255, 157, 0, 1);
@@ -588,6 +635,27 @@
   top: 3051px;
   left: 92px;
   border-radius: 10px;
+}
+.viewCertificateBtn {
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  background: rgba(14, 84, 177, 1);
+  color: rgba(255, 255, 255, 1);
+  font-family: "Etna";
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 3155px;
+  left: 92px;
+  padding: 12px 24px !important;
+  border-radius: 10px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.viewCertificateBtn:hover {
+  background: rgba(8, 51, 117, 1);
 }
 .text__i8O {
   display: block;
@@ -1572,7 +1640,7 @@
   justify-content: flex-start;
 }
 .adobeExpressFile1 {
-  background: url("/plasmic/porto/images/adobeExpressFile1.png") center center / cover no-repeat;
+  background: url("/plasmic/porto/Iconsocialmedia/Youtube.png") center center / cover no-repeat;
   width: 30px;
   height: 30px;
   display: block;
@@ -1580,7 +1648,7 @@
   flex-shrink: 0;
 }
 .setOfBlackCircleSocialMediaLogosWdsfdfsfdsithNewXLogoRemovebgPreview1 {
-  background: url("/plasmic/porto/images/setOfBlackCircleSocialMediaLogosWdsfdfsfdsithNewXLogoRemovebgPreview1.png") center center / cover no-repeat;
+  background: url("/plasmic/porto/Iconsocialmedia/LinkedIn.png") center center / cover no-repeat;
   width: 30px;
   height: 30px;
   display: block;
@@ -1588,7 +1656,7 @@
   flex-shrink: 0;
 }
 .sdasdasRemovebgPreview1 {
-  background: url("/plasmic/porto/images/sdasdasRemovebgPreview1.png") center center / cover no-repeat;
+  background: url("/plasmic/porto/Iconsocialmedia/Instagram.png") center center / cover no-repeat;
   width: 30px;
   height: 30px;
   display: block;
@@ -1596,9 +1664,18 @@
   flex-shrink: 0;
 }
 .setOfBlackCircleSocialMediaLogosWithOoooooNewXLogoRemovebgPreview1 {
-  background: url("/plasmic/porto/images/setOfBlackCircleSocialMediaLogosWithOoooooNewXLogoRemovebgPreview1.png") center center / cover no-repeat;
+  background: url("/plasmic/porto/Iconsocialmedia/Tiktok.png") center center / cover no-repeat;
   width: 30px;
   height: 30px;
+  display: block;
+  position: relative;
+  flex-shrink: 0;
+}
+.threadIcon {
+  background: url("/plasmic/porto/Iconsocialmedia/Thread.png") center center / cover no-repeat;
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
   display: block;
   position: relative;
   flex-shrink: 0;

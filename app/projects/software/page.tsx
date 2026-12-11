@@ -14,7 +14,7 @@ const softwareData = [
     description: "personal work",   // Edit deskripsi di baris ini
     date: "2026.08.07",             // Edit tanggal di baris ini
     websiteUrl: "https://example.com", // Edit link website di baris ini
-    fullDescription: "Ceritakan lebih detail tentang proyek Fundbiz di sini. Apa fungsinya, teknologi yang digunakan, atau peran Anda dalam proyek ini.", // Edit deskripsi lengkap di baris ini
+    fullDescription: "Platform Jual Beli Untuk Membantu Pengumpulan Dana UKM", // Edit deskripsi lengkap di baris ini
   },
   {
     src: "/Software/PBLHub.jpeg",
@@ -23,7 +23,7 @@ const softwareData = [
     description: "personal work",   // Edit deskripsi di baris ini
     date: "2026.08.07",             // Edit tanggal di baris ini
     websiteUrl: "https://example.com", // Edit link website di baris ini
-    fullDescription: "Ceritakan lebih detail tentang proyek PBLHub di sini.", // Edit deskripsi lengkap di baris ini
+    fullDescription: "WEB untuk membantuk Penugasan PBL di kampus untuk mempermudah mahasiswa dan dosen", // Edit deskripsi lengkap di baris ini
   },
   {
     src: "/Software/Polaris.jpg",
@@ -32,7 +32,16 @@ const softwareData = [
     description: "personal work",   // Edit deskripsi di baris ini
     date: "2026.08.07",             // Edit tanggal di baris ini
     websiteUrl: "https://example.com", // Edit link website di baris ini
-    fullDescription: "Ceritakan lebih detail tentang proyek Polaris di sini.", // Edit deskripsi lengkap di baris ini
+    fullDescription: "PBL Hub Versi Aplikasi", // Edit deskripsi lengkap di baris ini
+  },
+  {
+    src: "/Software/DoQuest.png",
+    previewSrc: "/Software/DoQuest.png",
+    title: "DoQuest",
+    description: "personal work",
+    date: "2026.12.11",
+    websiteUrl: "https://drive.google.com/drive/folders/1NO70zTRwwzKp3EmsGtbMrDUKhNObT3GL",
+    fullDescription: "Project untuk Lomba,, DoQuest Adalah sebuah web untuk membantu kita mengatur kegiatan kita (To-DoList) tapi dengan pendekatan Game",
   }
 ];
 
@@ -41,7 +50,7 @@ export default function SoftwarePage() {
 
   return (
     <main className="flex-grow bg-[#0C479D] min-h-screen pt-[120px] px-[5%] md:px-[8%] pb-20 relative">
-      <div className="w-full mb-8">
+      <div className="w-full mb-8 relative z-30" style={{ marginBottom: "2rem" }}>
         <Link href="/" className="inline-flex items-center bg-white text-[#0C479D] px-4 py-2 font-bold hover:bg-gray-100 text-lg transition-colors shadow-md">
           <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M10 19l-7-7m0 0l7-7m-7 7h18" /></svg>
           Back
@@ -67,22 +76,30 @@ export default function SoftwarePage() {
         {softwareData.map((software, index) => (
           <div
             key={index}
-            className="relative aspect-video overflow-hidden group cursor-pointer border-2 border-white/20 shadow-lg bg-black/20"
+            className="group cursor-pointer flex flex-col"
             onClick={() => setSelectedSoftware(software)}
           >
-            <Image
-              src={software.src}
-              alt={software.title}
-              fill
-              className="object-cover transition-transform duration-500 group-hover:scale-105"
-            />
-            {/* View Icon overlay */}
-            <div className="absolute inset-0 flex items-center justify-center bg-[#0C479D]/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <svg className="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                <path strokeLinecap="round" strokeLinejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
-              </svg>
+            <div className="relative aspect-video overflow-hidden border-2 border-white/20 shadow-lg bg-black/20">
+              <Image
+                src={software.src}
+                alt={software.title}
+                fill
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              {/* View Icon overlay */}
+              <div className="absolute inset-0 flex items-center justify-center bg-[#0C479D]/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <svg className="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                </svg>
+              </div>
             </div>
+            <h3
+              className="text-white font-bold text-lg md:text-xl tracking-tight group-hover:text-[#9BB9EB] transition-colors"
+              style={{ marginTop: "0.75rem" }}
+            >
+              {software.title}
+            </h3>
           </div>
         ))}
       </div>
